@@ -52,3 +52,8 @@ function funcaoLogin() {
 function funcaoCadastro() {
     alert('📋 Cadastro de parceiros e fornecedores autorizados. Em breve disponível.');
 }
+// Anos de história da Vought, calculados automaticamente a partir da fundação (1940)
+const anosHistoria = document.getElementById('anos-historia');
+if (anosHistoria) {
+    anosHistoria.textContent = new Date().getFullYear() - 1940;
+}
